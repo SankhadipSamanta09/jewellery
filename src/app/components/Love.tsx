@@ -4,12 +4,12 @@ import React from "react";
 import Image from "next/image";
 
 const categories = [
-  { name: "WEDDING BANDS", image: "/WEDDING BANDS.png" },
-  { name: "EVERYDAY PENDANTS", image: "/EVERYDAY PENDANTS.png" },
-  { name: "BESTSELLING STYLES", image: "/BESTSELLING STYLES.png" },
-  { name: "NEW STYLES FOR KIDS", image: "/NEW STYLES FOR KIDS.png" },
-  { name: "DAILYWEAR HOOPS", image: "/DAILYWEAR HOOPS.png" },
-  { name: "NOSE PINS", image: "/NOSE PINS.png" },
+  { name: "WEDDING BANDS", image: "/love1.png" },
+  { name: "EVERYDAY PENDANTS", image: "/love2.png" },
+  { name: "BESTSELLING STYLES", image: "/love3.png" },
+  { name: "NEW STYLES FOR KIDS", image: "/love4.png" },
+  { name: "DAILYWEAR HOOPS", image: "/love5.png" },
+  { name: "NOSE PINS", image: "/love6.png" },
 ];
 
 const Love = () => {
