@@ -4,17 +4,17 @@ import React from "react";
 import Image from "next/image";
 
 const categories = [
-  { name: "WEDDING BANDS", image: "/love1.png" },
-  { name: "EVERYDAY PENDANTS", image: "/love2.png" },
-  { name: "BESTSELLING STYLES", image: "/love3.png" },
-  { name: "NEW STYLES FOR KIDS", image: "/love4.png" },
-  { name: "DAILYWEAR HOOPS", image: "/love5.png" },
-  { name: "NOSE PINS", image: "/love6.png" },
+  { name: "WEDDING BANDS", image: "/WEDDING BANDS.png" },
+  { name: "EVERYDAY PENDANTS", image: "/EVERYDAY PENDANTS.png" },
+  { name: "BESTSELLING STYLES", image: "/BESTSELLING STYLES.png" },
+  { name: "NEW STYLES FOR KIDS", image: "/NEW STYLES FOR KIDS.png" },
+  { name: "DAILYWEAR HOOPS", image: "/DAILYWEAR HOOPS.png" },
+  { name: "NOSE PINS", image: "/NOSE PINS.png" },
 ];
 
 const Love = () => {
   return (
-    <section className="w-full bg-[#F5F0FA] rounded-2xl mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-8 py-8 md:py-12 my-4">
+    <section className="w-full bg-[#F5F0FA]  mx-auto max-w-[1400px] px-4 sm:px-6 lg:px-8 pb-8 mb:pb-12 mb-4 md:mt-12 md:pt-12">
       <div className="flex flex-col md:flex-row items-center md:items-start gap-6 md:gap-8">
         
         {/* Left Side - Gift Box + Heading */}

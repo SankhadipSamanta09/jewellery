@@ -40,7 +40,7 @@ const Hero = () => {
   const images = isMobile ? mobileImages : desktopImages;
 
   // Auto Slide: 5 sec wait + 1 sec animation = 6 sec total per slide
-  const SLIDE_DURATION = 5000; // 5 seconds wait time
+  const SLIDE_DURATION = 2000; // 5 seconds wait time
   const ANIMATION_DURATION = 1000; // 1 second animation
 
   const startAutoSlide = useCallback(() => {
@@ -162,25 +162,7 @@ const Hero = () => {
         </button>
       </div>
 
-      {/* Dots */}
-      <div className="flex items-center justify-center gap-2.5 py-4 bg-white">
-        {images.map((_, index) => (
-          <button
-            key={index}
-            onClick={() => goToSlide(index)}
-            aria-label={`Go To Slide ${index + 1}`}
-            className={`relative rounded-full transition-all duration-500 ease-out ${
-              index === currentIndex
-                ? "w-8 h-2.5 bg-violet-500 shadow-[0_0_12px_rgba(139,92,246,0.6)]"
-                : "w-2.5 h-2.5 bg-gray-300 hover:bg-gray-400 hover:scale-125"
-            }`}
-          >
-            {index === currentIndex && (
-              <span className="absolute inset-0 rounded-full animate-ping bg-violet-400/50" />
-            )}
-          </button>
-        ))}
-      </div>
+      
     </section>
   );
 };
